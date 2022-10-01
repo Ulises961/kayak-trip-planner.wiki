@@ -2,9 +2,9 @@
 
 * A user can create a trip that can be shared among other app members. A member can refuse to be part of a trip
 * The app needs the users contact info.
-* The user holds a log of hours paddled and average sea difficulty, every log entry must be endorsed by another user. This can be achieved by calculating the 
+* The user holds a log of hours paddled and average sea difficulty, every log entry must be endorsed by another user. 
 * The members that take part in the trip are called company.
-* A company shares an itinerary, inventory and costs.
+* A company shares an itinerary, inventory and costs of a trip.
 * The company is composed of a leader and mates.
   * there must be at least 1 member
   * if the member is composed of only 1 member that member is also the leader

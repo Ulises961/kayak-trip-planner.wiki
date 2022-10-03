@@ -1,7 +1,7 @@
 # Requirements
 
-* A user can create a trip that can be shared among other app members. A member can refuse to be part of a trip
-* The app needs the users contact info.
+* A user can create a trip that can be shared among other app members. A user can refuse to be part of a trip. 
+* The app needs the users contact info. The user information that interests the application is mail,phone, name and profile picture,
 * The user holds a log of hours paddled and average sea difficulty, every log entry must be endorsed by another user. 
 * The members that take part in the trip are called company.
 * A company shares an itinerary, inventory and costs of a trip.
@@ -19,10 +19,12 @@
   * total miles covered
   * total miles expected to be covered
 * Inventory is composed of items which can be categorized eg. firs-aid, camping-kits, ecc..
+  an item has name, a flag to inform if it has been checked for a particular trip.
 
 * Weather conditions are composed of
   * wind direction
   * wind speed
+  * wind gust
   * temperature
   * cloud state
   * rain 
@@ -34,14 +36,17 @@
   * waves 
     * direction
     * height
-    * period
+  * moon phase to provide information on the height of the tides range
+  * hour of high and low tide
 * stops are composed of
+  * type of stop, eg (short break, overnight stop, lunch stop)
   * point of track
     * gps position
     * next point only finish point does not have a next point
     * previous point only start point does not have a previous point
-  * points of interest
+    * notes
+    * points of interest
     * category
-  * notes
-  * images
+    * images
+
 

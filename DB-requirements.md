@@ -10,11 +10,16 @@
   * if the member is composed of only 1 member that member is also the leader
   * if the only leader abandons the company then he or she must name another person in his stead
 * An itinerary is composed of at least one day of itinerary
+  * can be public or private
+    * public: all users can see info about the itinerary
+    * private: only the members of the company 
   * on day of itinerary is composed of total miles
   * weather conditions -on hourly basis
   * state of the sea - hourly basis
   * stops
+  * has starting point
   * points of track
+  * has end point
   * date
   * total miles covered
   * total miles expected to be covered
